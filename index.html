@@ -240,6 +240,14 @@
   .map-side p{color:var(--ink-soft);margin:0 0 14px;max-width:46ch}
   .map-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
   .map-chips span{font-size:14px;font-weight:600;background:var(--surface-2);border:1px solid var(--line);padding:6px 13px;border-radius:999px;color:var(--ink-soft)}
+  /* BLOG */
+  .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+  @media(max-width:820px){.blog-grid{grid-template-columns:1fr}}
+  .blog-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px}
+  .blog-card .blog-tag{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-family:"Sora",sans-serif}
+  .blog-card h3{font-size:19px}
+  .blog-card p{color:var(--ink-soft);margin:0;font-size:15.5px;flex:1}
+  .blog-card .coming{font-weight:700;font-size:14.5px;color:var(--brand)}
   /* FAQ */
   .faq{display:grid;gap:12px;max-width:820px}
   .faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
@@ -323,7 +331,7 @@
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#education">Education</a>
-      <a href="#travel">Travel</a>
+      <a href="#blog">Blog</a>
       <a href="#faq">FAQ</a>
       <a href="#contact" class="nav-cta">Hire / Contact</a>
     </nav>
@@ -519,12 +527,12 @@
   </section>
 
   <!-- TRAVEL -->
-  <section id="travel">
+  <section id="blog">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div class="sec-tag">Travel Diary</div>
-        <h2><span lang="bn">ঘুরাঘুরি</span> — Seven journeys across Bangladesh</h2>
-        <p>From the northern tip to the southern sea — every trip is a story, and every story gives me new ideas for my work.</p>
+        <div class="sec-tag">Personal Blog</div>
+        <h2><span lang="bn">ভ্রমণ ব্লগ</span> — Stories from my journeys across Bangladesh</h2>
+        <p><span lang="bn">এটা আমার ব্যক্তিগত ভ্রমণ ব্লগ।</span> From the northern tip to the southern sea — every trip is a story, and I write those stories here: the places, the photos, and what each journey taught me. Seven journeys so far, and the stories are on their way.</p>
       </div>
       <div class="map-layout reveal">
         <div class="journey-stage">
@@ -551,9 +559,29 @@
             <span>North to South</span>
             <span>Sea &amp; Rivers</span>
             <span>Hills &amp; Greenery</span>
-            <span>Travel Stories</span>
+            <span>Blog Stories</span>
           </div>
         </div>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card reveal">
+          <div class="blog-tag"><span lang="bn">ভ্রমণ ব্লগ</span> · Sea</div>
+          <h3>সাগর পাড়ের গল্প — Cox's Bazar</h3>
+          <p>দক্ষিণের সাগর পাড়ে কাটানো দিনগুলো — ঢেউ, বালি আর সূর্যাস্তের গল্প।</p>
+          <span class="coming">গল্প আসছে →</span>
+        </article>
+        <article class="blog-card reveal">
+          <div class="blog-tag"><span lang="bn">ভ্রমণ ব্লগ</span> · Hills</div>
+          <h3>পাহাড় আর চা বাগান</h3>
+          <p>সবুজ পাহাড়, চা বাগান আর পাহাড়ি পথে হাঁটার গল্প।</p>
+          <span class="coming">গল্প আসছে →</span>
+        </article>
+        <article class="blog-card reveal">
+          <div class="blog-tag"><span lang="bn">ভ্রমণ ব্লগ</span> · North</div>
+          <h3>উত্তরের শেষ প্রান্ত — Tetulia</h3>
+          <p>বাংলাদেশের উত্তরের শেষ প্রান্তে কাটানো দিনগুলোর গল্প।</p>
+          <span class="coming">গল্প আসছে →</span>
+        </article>
       </div>
     </div>
   </section>
@@ -642,7 +670,7 @@
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#education">Education</a>
-      <a href="#travel">Travel</a>
+      <a href="#blog">Blog</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </div>
